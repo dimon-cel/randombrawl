@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RandomBrawl</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+color:white;
+text-align:center;
+}
+
+header{
+background:linear-gradient(90deg,#ffcc00,#ff7b00);
+color:black;
+padding:40px;
+box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+h1{
+font-size:60px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+}
+
+button{
+background:#ffcc00;
+border:none;
+padding:18px 35px;
+font-size:22px;
+font-weight:bold;
+border-radius:12px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+#fighter{
+margin-top:40px;
+font-size:40px;
+color:#ffcc00;
+min-height:80px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+margin-top:30px;
+border-radius:15px;
+}
+
+footer{
+margin-top:50px;
+padding:20px;
+background:#111827;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🎲 RandomBrawl 🎲</h1>
+<p>Получи случайного бойца Brawl Stars</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Нажми кнопку и получи случайного бойца!</h2>
+<br>
+<button onclick="randomBrawler()">🎲 Выбрать бойца</button>
+
+<div id="fighter">
+Нажми кнопку выше
+</div>
+</div>
+
+<div class="card">
+<h2>О сайте</h2>
+<p>
+RandomBrawl помогает случайно выбрать бойца для челленджей,
+друзей или просто ради веселья.
+</p>
+</div>
+
+</div>
+
+<footer>
+⭐ RandomBrawl Fan Project ⭐
+</footer>
+
+<script>
+
+const brawlers = [
+"Shelly","Nita","Colt","Bull","Brock","El Primo","Barley","Poco","Rosa",
+"Jessie","Dynamike","Tick","8-Bit","Rico","Darryl","Penny","Carl","Jacky",
+"Gus","Bo","Emz","Stu","Piper","Pam","Frank","Bibi","Bea","Nani","Edgar",
+"Griff","Grom","Bonnie","Gale","Colette","Belle","Ash","Lola","Sam","Mandy",
+"Maisie","Hank","Pearl","Larry & Lawrie","Angelo","Mortis","Tara","Gene",
+"Max","Mr. P","Sprout","Byron","Squeak","Lou","Ruffs","Buzz","Fang","Eve",
+"Janet","Otis","Buster","Gray","R-T","Willow","Doug","Chuck","Charlie",
+"Mico","Melodie","Lily","Finx","Spike","Crow","Leon","Sandy","Amber","Meg",
+"Chester","Cordelius","Kit","Draco","Kenji","Juju","Ollie","Clancy","Moe",
+"Surge","Shade","Meeple","Alli","Trunk","Kaze","Jae-Yong"
+];
+
+function randomBrawler() {
+let random =
+brawlers[Math.floor(Math.random() * brawlers.length)];
+
+document.getElementById("fighter").innerHTML =
+"⭐ Тебе выпал:<br><br><b>" + random + "</b>";
+}
+
+</script>
+
+</body>
+</html>
